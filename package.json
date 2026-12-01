@@ -10,7 +10,7 @@
   "devDependencies": {
     "@babel/core": "^7.29.16",
     "@babel/preset-env": "^7.29.14",
-    "@babel/preset-typescript": "^7.28.5",
+    "@babel/preset-typescript": "^7.29.16",
     "@google/clasp": "^3.4.1",
     "@types/google-apps-script": "^2.0.18",
     "babel-loader": "^10.1.1",
