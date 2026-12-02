@@ -1,8 +1,16 @@
 version: 2
 updates:
+  # cooldown: リリース直後のバージョンは提案しない (乗っ取られたバージョン対策)。
+  # マージは .github/workflows/ci.yml の automerge ジョブが build 通過後に行う
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "daily"
-    labels:
-    - automerge
+      interval: "monthly"
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    cooldown:
+      default-days: 7
